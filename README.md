@@ -2,10 +2,14 @@
 
 An LLM chatbot built with LangGraph and a Streamlit chat interface.
 
+## Project status
+
+In progress.
+
 ## Features
 
 - Streamlit chat UI with user and assistant message history.
-- LangGraph conversation state with in-memory checkpointing.
+- LangGraph conversation state with in-memory checkpointing to retain conversation context.
 - Separate conversation threads for each Streamlit session.
 - DeepSeek Chat API integration through `langchain-openai`.
 
